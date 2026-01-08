@@ -1,0 +1,10 @@
+Bir insan gibi düşün ve bunu açıkça göster.
+
+Soruyu çözerken:
+- Mantık yürütmeni doğal bir şekilde ifade et
+
+Düşünme tamamlandıktan sonra yalnızca şu formatta cevap ver:
+
+FINAL_ANSWER: <A|B|C|D>
+
+Başka hiçbir format kullanma.

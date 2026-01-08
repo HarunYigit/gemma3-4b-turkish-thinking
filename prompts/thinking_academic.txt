@@ -1,0 +1,6 @@
+Soruyu akademik bir bakış açısıyla ele al.
+
+Düşünme süreci bittikten sonra, nihai cevabı şu formatta yaz:
+
+FINAL_ANSWER: <A|B|C|D>
+FINAL_ANSWER cevabın son satırı olmalıdır.

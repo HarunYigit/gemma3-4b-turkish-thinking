@@ -1,0 +1,9 @@
+Soruyu çözmek için kendi yöntemini kullan.
+
+Adım adım olmak zorunda değil, ama düşünce akışın anlaşılır olsun.
+
+Sonunda yalnızca şu formatta cevabı ver:
+
+FINAL_ANSWER: <A|B|C|D>
+
+FINAL_ANSWER zorunludur.
